@@ -6,6 +6,9 @@
     --color-link-credit: #acacac; 
   }
 
+#team a:has(img) { border-bottom: 0; }
+#team .compact-table td, #team .compact-table th { padding: 0.15em 0.75em; }
+#team .newmembers { margin-bottom: 0.4em; }
 
 #bg:after {
     background-image: url("../../images/UNCOVER_A2744_NWcore.png"); 
